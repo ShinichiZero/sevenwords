@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none';">
+  <title>The Seven Last Words — A Meditation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme" id="body">
+
+  <!-- Live region for screen-reader announcements -->
+  <div id="sr-announce" aria-live="polite" aria-atomic="true" class="sr-only"></div>
+
+  <main id="app" aria-label="Seven Last Words gallery">
+
+    <!-- Word 1 -->
+    <section class="word-slide active" id="word-1" aria-labelledby="title-1" role="region">
+      <div class="glass-card">
+        <p class="word-number" aria-label="Word one of seven">I</p>
+        <blockquote class="scripture">
+          <p class="scripture-text">&ldquo;Father, forgive them; for they know not what they do.&rdquo;</p>
+          <footer class="scripture-ref"><cite>Luke 23:34</cite></footer>
+        </blockquote>
+        <p id="title-1" class="reflection">In the midst of agony, Jesus prayed for those who crucified Him — radical forgiveness offered freely to all who sin.</p>
+      </div>
+    </section>
+
+    <!-- Word 2 -->
+    <section class="word-slide" id="word-2" aria-labelledby="title-2" role="region" aria-hidden="true">
+      <div class="glass-card">
+        <p class="word-number" aria-label="Word two of seven">II</p>
+        <blockquote class="scripture">
+          <p class="scripture-text">&ldquo;Truly, I say to you, today you will be with me in paradise.&rdquo;</p>
+          <footer class="scripture-ref"><cite>Luke 23:43</cite></footer>
+        </blockquote>
+        <p id="title-2" class="reflection">To the repentant thief beside Him, Jesus offered immediate grace — salvation extended even in the final hour.</p>
+      </div>
+    </section>
+
+    <!-- Word 3 -->
+    <section class="word-slide" id="word-3" aria-labelledby="title-3" role="region" aria-hidden="true">
+      <div class="glass-card">
+        <p class="word-number" aria-label="Word three of seven">III</p>
+        <blockquote class="scripture">
+          <p class="scripture-text">&ldquo;Woman, behold your son&hellip; Behold your mother.&rdquo;</p>
+          <footer class="scripture-ref"><cite>John 19:26–27</cite></footer>
+        </blockquote>
+        <p id="title-3" class="reflection">Even from the cross, Jesus tended to those He loved — entrusting His mother to His beloved disciple with tender care.</p>
+      </div>
+    </section>
+
+    <!-- Word 4 -->
+    <section class="word-slide" id="word-4" aria-labelledby="title-4" role="region" aria-hidden="true">
+      <div class="glass-card">
+        <p class="word-number" aria-label="Word four of seven">IV</p>
+        <blockquote class="scripture">
+          <p class="scripture-text">&ldquo;My God, my God, why have you forsaken me?&rdquo;</p>
+          <footer class="scripture-ref"><cite>Matthew 27:46</cite></footer>
+        </blockquote>
+        <p id="title-4" class="reflection">A cry from the depths — the opening of Psalm 22. Jesus entered fully into the abyss of human desolation, bearing our abandonment.</p>
+      </div>
+    </section>
+
+    <!-- Word 5 -->
+    <section class="word-slide" id="word-5" aria-labelledby="title-5" role="region" aria-hidden="true">
+      <div class="glass-card">
+        <p class="word-number" aria-label="Word five of seven">V</p>
+        <blockquote class="scripture">
+          <p class="scripture-text">&ldquo;I thirst.&rdquo;</p>
+          <footer class="scripture-ref"><cite>John 19:28</cite></footer>
+        </blockquote>
+        <p id="title-5" class="reflection">Two words that hold the whole of human vulnerability. He who is the living water thirsted — fully entering our frail, mortal flesh.</p>
+      </div>
+    </section>
+
+    <!-- Word 6 -->
+    <section class="word-slide" id="word-6" aria-labelledby="title-6" role="region" aria-hidden="true">
+      <div class="glass-card">
+        <p class="word-number" aria-label="Word six of seven">VI</p>
+        <blockquote class="scripture">
+          <p class="scripture-text">&ldquo;It is finished.&rdquo;</p>
+          <footer class="scripture-ref"><cite>John 19:30</cite></footer>
+        </blockquote>
+        <p id="title-6" class="reflection">A triumphant declaration. The work of redemption was complete — not a cry of defeat, but a shout of eternal victory.</p>
+      </div>
+    </section>
+
+    <!-- Word 7 — light theme -->
+    <section class="word-slide" id="word-7" aria-labelledby="title-7" role="region" aria-hidden="true">
+      <div class="glass-card">
+        <p class="word-number" aria-label="Word seven of seven">VII</p>
+        <blockquote class="scripture">
+          <p class="scripture-text">&ldquo;Father, into your hands I commit my spirit.&rdquo;</p>
+          <footer class="scripture-ref"><cite>Luke 23:46</cite></footer>
+        </blockquote>
+        <p id="title-7" class="reflection">The last breath — a prayer of perfect trust. In absolute surrender, Jesus returned to the Father in peace and in love.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Navigation controls -->
+  <nav class="controls" aria-label="Gallery navigation">
+    <button id="btn-prev" class="nav-btn" aria-label="Previous word" disabled>
+      <span aria-hidden="true">&#8249;</span>
+    </button>
+
+    <div class="progress" role="group" aria-label="Progress indicator">
+      <button class="dot active" data-index="0" aria-label="Word 1 of 7" aria-current="true"></button>
+      <button class="dot" data-index="1" aria-label="Word 2 of 7"></button>
+      <button class="dot" data-index="2" aria-label="Word 3 of 7"></button>
+      <button class="dot" data-index="3" aria-label="Word 4 of 7"></button>
+      <button class="dot" data-index="4" aria-label="Word 5 of 7"></button>
+      <button class="dot" data-index="5" aria-label="Word 6 of 7"></button>
+      <button class="dot" data-index="6" aria-label="Word 7 of 7"></button>
+    </div>
+
+    <button id="btn-next" class="nav-btn" aria-label="Next word">
+      <span aria-hidden="true">&#8250;</span>
+    </button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
